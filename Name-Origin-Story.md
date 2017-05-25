@@ -1,0 +1,1 @@
+The game is named after a contender for the first video game, OXO by Sandy Douglas at Cabridge University in 1952. This being the second construction, it is xox2. The 2 can also be a reference to the fact that unlike the first xox, this one is PvP.
